@@ -1,0 +1,64 @@
+{
+  "backgroundColor": [
+    0.03500000014901161,
+    0.05000000074505806,
+    0.07500000298023224,
+    0.7799999713897705
+  ],
+  "borderColor": [
+    0.800000011920929,
+    0.8999999761581421,
+    1.0,
+    0.8999999761581421
+  ],
+  "borderThickness": 2.0,
+  "fontPath": "Asset\\Font\\MPLUS1-Regular.ttf",
+  "fontSize": 30.0,
+  "padding": 18.0,
+  "panelSize": [
+    620.0,
+    82.0
+  ],
+  "position": [
+    640.0,
+    129.0
+  ],
+  "steps": [
+    {
+      "name": "Move",
+      "requiredValue": 4.0,
+      "text": "WASDで移動してみよう"
+    },
+    {
+      "name": "Jump",
+      "requiredValue": 1.0,
+      "text": "Spaceでジャンプしてみよう"
+    },
+    {
+      "name": "Sand",
+      "requiredValue": 1.0,
+      "text": "Q / Eで砂を動かしてみよう"
+    },
+    {
+      "name": "Bomb",
+      "requiredValue": 1.0,
+      "text": "FでBombを投げてみよう"
+    },
+    {
+      "name": "Capture",
+      "requiredValue": 1.0,
+      "text": "猿を穴に落として捕まえてみよう！"
+    }
+  ],
+  "textAlign": 1,
+  "textColor": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "textOffset": [
+    0.0,
+    0.0
+  ]
+}
